@@ -1,0 +1,92 @@
+*{
+margin: 0px;
+padding: 0px;
+
+}
+.header{
+
+display: flex;
+justify-content: space-between;
+padding: 50px;
+background-color: #54b2b9;
+
+}
+.header h1 {
+ color: blue;
+
+}
+
+.ul{
+
+display: flex;
+gap: 30px;
+font-size: 25px;
+list-style: none;
+color: white;
+margin-right: 300px;
+
+}
+.sawir image{
+width: 100px;
+height: 50px;
+
+
+}
+.countainer{
+ display: flex;
+
+
+
+}
+.box1 image{
+width: 200px;
+height: 200px;
+margin-top: 30;
+
+}
+
+.ciilow {
+
+display: flex;
+width: 100px;
+height: 50px;
+
+}
+.text {
+
+width: 50px;
+height: 300px;
+background-color: blue;
+
+}
+  
+.box1 h1{
+
+padding-top: 30px;
+width: 100px;
+height: 50px;
+
+}
+.text p {
+    background-color: blue;
+    width: 100px;
+    height: 50px;
+
+
+}
+
+
+
+.image1 {
+
+width: 50px;
+height: 300px;
+background-color: red;
+}
+.image1 image {
+
+width: 100px;
+height: 300px;
+
+
+}
